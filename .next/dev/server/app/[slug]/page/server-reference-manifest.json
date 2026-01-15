@@ -1,0 +1,20 @@
+{
+  "node": {
+    "60cf45b01e449ce0561c84bd351b2bfc6392e60ec0": {
+      "workers": {
+        "app/[slug]/page": {
+          "moduleId": "[project]/websitez/Website/.next-internal/server/app/[slug]/page/actions.js { ACTIONS_MODULE0 => \"[project]/websitez/Website/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "submitLead",
+          "filename": "websitez/Website/src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/[slug]/page": "action-browser"
+      },
+      "exportedName": "submitLead",
+      "filename": "websitez/Website/src/app/actions.ts"
+    }
+  },
+  "edge": {}
+}
